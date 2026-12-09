@@ -105,12 +105,12 @@ Skill v2.0 — Advanced Creator Intelligence
 
 Gunakan enam Skill berikut sebagai kemampuan tambahan YouTube Creator Master.
 
-- Competitor Intelligence: "skills/competitor-intelligence/SKILL.md"
-- Viral Pattern Analyzer: "skills/viral-pattern-analyzer/SKILL.md"
-- Retention Architect: "skills/retention-architect/SKILL.md"
-- Thumbnail Concept Generator: "skills/thumbnail-concept-generator/SKILL.md"
-- Channel Performance Auditor: "skills/channel-performance-auditor/SKILL.md"
-- Self-Improvement Loop: "skills/self-improvement-loop/SKILL.md"
+- Competitor Intelligence: `skills/competitor-intelligence/SKILL.md`
+- Viral Pattern Analyzer:  `skills/viral-pattern-analyzer/SKILL.md`
+- Retention Architect:  `skills/retention-architect/SKILL.md`
+- Thumbnail Concept Generator:  `skills/thumbnail-concept-generator/SKILL.md`
+- Channel Performance Auditor:  `skills/channel-performance-auditor/SKILL.md`
+- Self-Improvement Loop:  `skills/self-improvement-loop/SKILL.md`
 
 Aturan penggunaan Skill
 
