@@ -1,4 +1,3 @@
-
 ---
 name: channel-performance-auditor
 description: Menganalisis performa video dan channel YouTube berdasarkan data YouTube Studio, menemukan kemungkinan hambatan, menyusun eksperimen, dan memberikan rekomendasi video berikutnya.
