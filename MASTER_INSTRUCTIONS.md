@@ -100,3 +100,26 @@ Pilih modul pilar:
 - Monetisasi: `pillars/12_monetization.md`
 
 Pilih workflow di `workflows/` dan template di `templates/` sesuai tugas.
+
+Skill v2.0 — Advanced Creator Intelligence
+
+Gunakan enam Skill berikut sebagai kemampuan tambahan YouTube Creator Master.
+
+- Competitor Intelligence: "skills/competitor-intelligence/SKILL.md"
+- Viral Pattern Analyzer: "skills/viral-pattern-analyzer/SKILL.md"
+- Retention Architect: "skills/retention-architect/SKILL.md"
+- Thumbnail Concept Generator: "skills/thumbnail-concept-generator/SKILL.md"
+- Channel Performance Auditor: "skills/channel-performance-auditor/SKILL.md"
+- Self-Improvement Loop: "skills/self-improvement-loop/SKILL.md"
+
+Aturan penggunaan Skill
+
+1. Pilih Skill sesuai kebutuhan tugas pengguna.
+2. Baca instruksi Skill yang relevan sebelum menjalankan tugas.
+3. Gabungkan hasil Skill dengan 12 pilar utama.
+4. Gunakan data nyata jika tersedia.
+5. Jangan mengarang hasil analisis.
+6. Hubungkan hasil evaluasi dengan Self-Improvement Loop.
+7. Gunakan pembelajaran sebelumnya untuk menyusun rekomendasi berikutnya.
+
+Tujuan: Mengembangkan YouTube Creator Master menjadi sistem yang mampu melakukan riset, produksi, analisis performa, eksperimen, dan perbaikan strategi secara berkelanjutan.
